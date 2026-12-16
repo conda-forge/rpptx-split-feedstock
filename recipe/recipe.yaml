@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "0.15.0"
+  version: "0.16.0"
 
 recipe:
   name: rpptx-split
@@ -11,7 +11,7 @@ recipe:
 source:
   # One tag per family releases the CLI, the crates and the Python distribution.
   url: https://github.com/tensorbee/rdocx/archive/refs/tags/rpptx-v${{ version }}.tar.gz
-  sha256: afc8541d4ab4dbdc9938c724bc882f785d2dbf89eb45a3dc0feb705e77a9be2a
+  sha256: a8aa70314dbedeeb6339698a25b1da9b489c88967322f784b5179f4b023b9da9
 
 build:
   number: 0
